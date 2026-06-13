@@ -1,0 +1,7 @@
+timestamp,prediction,severity,action,container_id
+2026-04-11 22:34:54,Normal,None,No Action,N/A
+2026-04-11 22:35:05,Normal,None,No Action,N/A
+2026-04-11 22:35:24,Normal,None,No Action,N/A
+2026-04-11 22:38:41,Probe,Low,Monitoring — log and observe traffic,N/A
+2026-04-11 22:38:49,Normal,None,No Action,N/A
+2026-04-11 22:38:57,R2L,High,Container Isolation — pause and stop container,12
