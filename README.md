@@ -4,18 +4,6 @@ ML-based IDS using Binary Tree SVM, XGBoost Feature Selection, and Crow Search A
 
 ---
 
-## Team Member Responsibilities
-
-| # | File | Who presents it | What to explain |
-|---|------|----------------|-----------------|
-| 1 | `data_processor.py` | Member 1 | NSL-KDD format, 41 features, label mapping, StandardScaler |
-| 2 | `feature_selector.py` | Member 2 | XGBoost importance, top-20 selection, importance chart |
-| 3 | `csa_optimizer.py` | Member 3 | Crow Search Algorithm, position update equation, convergence |
-| 4 | `svm_classifier.py` | Member 4 | Binary tree architecture, SVM1/2/3, RBF kernel, evaluation |
-| 5 | `response_engine.py` + `dashboard.py` | Member 5 | Severity mapping, Docker isolation, Streamlit UI |
-
----
-
 ## Setup & Running
 
 ### 1. Install dependencies
